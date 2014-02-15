@@ -18,7 +18,7 @@ All of the functionality provided by the Telemachus web socket service does not 
 
     {"run":[f.stage]}
 
-Since all of these commands are JSON formatted strings, they can be composed in expected manner. For example, the following command will subscribe to the vessel's altitude and name, and additionally change the stream frequency to twice a second.
+Since all of these commands are JSON formatted strings, they can be composed in the expected manner. For example, the following command will subscribe to the vessel's altitude and name, and additionally change the stream frequency to twice a second.
 
     {
       "+": ["v.altitude", "v.name"],
