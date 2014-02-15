@@ -12,7 +12,7 @@ The above example will return the corresponding altitude and mission time values
 
 If an API string does not exist, then an internal server error page will be returned instead.
 
-### Available API Strings
+### API Strings
 
 The API strings which are currently supported can be discovered by reading the [DataLinkHandlers](https://github.com/richardbunt/Telemachus/blob/master/Telemachus/src/DataLinkHandlers.cs) source file.
 
