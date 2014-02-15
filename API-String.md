@@ -1,0 +1,1 @@
+_API string_ are used to identify values or functions within KSP such as v.altitude which is mapped to the altitude of the vessel you are currently flying. The API strings which are currently supported can be discovered by reading the [DataLinkHandlers](https://github.com/richardbunt/Telemachus/blob/master/Telemachus/src/DataLinkHandlers.cs) source file.
