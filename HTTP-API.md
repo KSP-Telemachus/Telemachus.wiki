@@ -1,10 +1,10 @@
 Data can be collected from KSP by using any HTTP client to make a request to the appropriate URL. The following example demonstrates how to construct such URL.
 
-    http://<ip-address>:<port>/telemachus/datalink?a=**v.alt**
+    http://<ip-address>:<port>/telemachus/datalink?a=v.altitude
 
-The portion of the API call in bold is known as the _API string_ and is used to identify values or functions within KSP. These _API strings_ can be chained together using the & character, an example is shown below.
+[API strings](https://github.com/richardbunt/Telemachus/wiki/API-String) can be chained together using the & character to allow multiple items of data to be return from a single request, an example is shown below.
 
-    http://<ip-address>:<port>/telemachus/datalink?**a**=v.alt&**b**=v.missionTime
+    http://<ip-address>:<port>/telemachus/datalink?**a**=v.altitude&**b**=v.missionTime
 
 The above example will return the corresponding altitude and mission time values from KSP as a JSON formatted string. The attribute names in the returned JSON will match the identifiers (marked in bold) before the assignment character. An example of the returned data is given below.
 
@@ -12,8 +12,6 @@ The above example will return the corresponding altitude and mission time values
 
 If an API string does not exist, then an internal server error page will be returned instead.
 
-### API Strings
 
-The API strings which are currently supported can be discovered by reading the [DataLinkHandlers](https://github.com/richardbunt/Telemachus/blob/master/Telemachus/src/DataLinkHandlers.cs) source file.
 
 
