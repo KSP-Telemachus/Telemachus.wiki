@@ -4,7 +4,7 @@ Data can be collected from KSP using the Telemachus web sockets API, to connect 
 
 This API, at its core, is a subscription based API which allows interest to be registered in a particular [API string](https://github.com/richardbunt/Telemachus/wiki/API-String). For example, to subscribe to the vessels altitude send the following JSON formatted command to the server.
 
-    {"+": ["v.altitude", "v.name"]}
+    {"+": ["v.altitude"]}
 
 Likewise, to unsubscribe from the vessels altitude use a command of the following form.
 
@@ -18,9 +18,9 @@ All of the functionality provided by the Telemachus web socket service does not 
 
     {"run":[f.stage]}
 
-Since all of these commands are JSON formatted string, they can be composed in expected way. For example, the following command will subscribe to the vessels altitude and change the stream frequency to twice a second.
+Since all of these commands are JSON formatted string, they can be composed in expected way. For example, the following command will subscribe to the vessels altitude and name, and additionally change the stream frequency to twice a second.
 
     {
-      "+": ["v.altitude"],
+      "+": ["v.altitude", "v.name"],
       {"rate": 500}
     }
