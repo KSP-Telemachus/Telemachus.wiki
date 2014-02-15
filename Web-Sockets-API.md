@@ -1,4 +1,4 @@
-Data can be collected from KSP using the Telemachus web socket API. To connect to the Telemachus web socket server use a URL of the following form.
+Data can be collected from KSP using the Telemachus web socket API, which sits on top of the rfc6455 web socket protocol.  To connect to the Telemachus web socket server use a URL of the following form.
 
     ws://<ip-address>:<port>/datalink
 
