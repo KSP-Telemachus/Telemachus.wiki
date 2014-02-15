@@ -14,7 +14,7 @@ No data is sent from the server until the first subscription command is used, at
 
     {"rate": 1000}
 
-All of the functionality provided by the Telemachus web socket service does not fit the publish/subscribe model, such as the ability to stage a craft - which is an action that is (usually) performed at irregular intervals. To instruct the server to stage a craft the following protocol command would be used.
+All of the functionality provided by the Telemachus web socket service does not fit the subscribe/publish model, such as the ability to stage a craft - which is an action that is (usually) performed at irregular intervals. To instruct the server to stage a craft the following protocol command would be used.
 
     {"run":[f.stage]}
 
