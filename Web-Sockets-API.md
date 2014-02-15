@@ -22,5 +22,5 @@ Since all of these commands are JSON formatted string, they can be composed in e
 
     {
       "+": ["v.altitude", "v.name"],
-      {"rate": 500}
+      "rate": 500
     }
