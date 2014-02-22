@@ -1,1 +1,1 @@
-Welcome to the Telemachus wiki!
+[User Guide](User-Guide)
