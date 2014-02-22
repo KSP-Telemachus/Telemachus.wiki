@@ -2,7 +2,7 @@ Data can be collected from KSP by using any HTTP client to make a request to the
 
     http://<ip-address>:<port>/telemachus/datalink?a=v.altitude
 
-[API strings](https://github.com/richardbunt/Telemachus/wiki/API-String) can be chained together using the & character to allow multiple items of data to be return from a single request, an example is shown below.
+[API strings](API-String) can be chained together using the & character to allow multiple items of data to be return from a single request, an example is shown below.
 
     http://<ip-address>:<port>/telemachus/datalink?a=v.altitude&b=v.missionTime
 
