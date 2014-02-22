@@ -2,7 +2,7 @@ Data can be collected from KSP using the Telemachus web socket API, which sits o
 
     ws://<ip-address>:<port>/datalink
 
-This API, at its core, is subscription based which allows interest to be registered in particular [API strings](https://github.com/richardbunt/Telemachus/wiki/API-String). For example, in order to subscribe to the vessel's altitude the following JSON formatted command should be sent to the server.
+This API, at its core, is subscription based which allows interest to be registered in particular [API strings](API-String). For example, in order to subscribe to the vessel's altitude the following JSON formatted command should be sent to the server.
 
     {"+": ["v.altitude"]}
 
