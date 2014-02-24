@@ -7,6 +7,7 @@
 **Note:** If you wish to use the temperature graph, you must place at least one "2HOT Thermometer" sensor on your craft. The same is true for the other visualisations requiring sensor input.
 
 **Step 3.** Start the flight.
+
 **Step 4.** To view a visualisation use the right click part menu, and click the "Open Link" button.
 
 ![](http://i.imgur.com/4XEJM8G.jpg)
