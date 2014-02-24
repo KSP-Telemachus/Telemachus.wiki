@@ -39,4 +39,4 @@ The following is the null message:
 
     {}
 
-This is sent when not in the flight scene or there are no longer any subscriptions or outstanding commands. 
+This is sent while a stream is active but KSP is not currently in the flight scene, or there are no longer any subscriptions or outstanding commands. 
