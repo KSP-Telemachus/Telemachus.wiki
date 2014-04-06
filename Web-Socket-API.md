@@ -24,6 +24,10 @@ All of the functionality provided by the Telemachus web socket service does not 
 
     {"run":["f.stage"]}
 
+Some commands may take one or more parameters. They are passed in brackets **as part of the command name** and separated by commas. 
+
+    {"run":["f.rcs[True]"]}
+
 ###Composing Operations
 
 Since all of these commands are JSON formatted strings, they can be composed in the expected manner. For example, the following command will subscribe to the vessel's altitude and name, and additionally change the stream frequency to twice a second.
