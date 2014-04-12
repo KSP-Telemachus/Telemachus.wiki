@@ -24,6 +24,8 @@ All of the functionality provided by the Telemachus web socket service does not 
 
     {"run":["f.stage"]}
 
+### Parameters
+
 Some commands may take one or more parameters. They are passed in brackets **as part of the command name** and separated by commas. 
 
     {"run":["f.rcs[True]"]}
