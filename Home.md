@@ -1,5 +1,6 @@
 ##Getting Started
 
+* [Building](Building)
 * [Installation](Installation)
 * [User Guide](User-Guide)
 * [Browser Compatibility](Browser-Compatibility)
