@@ -32,6 +32,7 @@
         ├── Ships
         ├── saves
         ├── Internals
-        └── GameData
+        └── GameData
+
 ```
 3. Open in Visual Studio.
