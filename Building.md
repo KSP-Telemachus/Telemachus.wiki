@@ -1,7 +1,7 @@
 ###Visual Studio
 
 1. Clone the Telemachus repository.
-2. Create a directory called `ksp-telemachus-dev` in the freshly cloned repository, then copy the KSP game files into this newly created directory. If you have done this correctly your repository structure will look something like the following.
+2. Create a directory called `ksp-telemachus-dev` in the freshly cloned repository, then copy the KSP game files into this newly created directory. If you have done this correctly, your folder structure will look something like the following.
 
     ```
     ├── Licences
