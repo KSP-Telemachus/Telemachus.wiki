@@ -34,5 +34,6 @@
         ├── Internals
         └── GameData
 
-```
+    ```
+
 3. Open in Visual Studio.
