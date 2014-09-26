@@ -26,7 +26,7 @@
     │   ├── WebPages
     │   └── WebPagesTest
     └── ksp-telemachus-dev
-        ├── KSP_Data
+    ├── KSP_Data
         ├── Launcher_Data
         ├── Plugins
         ├── Ships
