@@ -9,6 +9,7 @@
 
 * [HTTP API](HTTP-API)
 * [Web Socket API](Web-Socket-API)
+* [API Strings](API-Strings)
 
 ##Other
 * [Credits](Credits)
