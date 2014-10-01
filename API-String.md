@@ -7,6 +7,7 @@ _API strings_ are used to identify values or functions within KSP, such asv.alti
  3 - Off
  4 - Not found.
 * Plotable
+
 ### v.setYaw
 * Yaw [float yaw]
 * Not Plotable
