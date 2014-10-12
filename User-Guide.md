@@ -4,7 +4,7 @@
 
 ![](http://i.imgur.com/oZn6BHX.png)
 
-**Note:** If you wish to use the temperature graph, you must place at least one "2HOT Thermometer" sensor on your craft. The same is true for the other visualisations requiring sensor input.
+**Note:** If you wish to use the temperature graph, you must place at least one "2HOT Thermometer" sensor on your craft. The same is true for the other visualisations requiring sensor input. Additionally, "Toggle Display" on a sensor's right click menu must be clicked in order for data to be sent.
 
 **Step 3.** Start the flight.
 
