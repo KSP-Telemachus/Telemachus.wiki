@@ -23,7 +23,7 @@
 * Increase accuracy of sensors by using internal functions at the sensor parts position.
 * Overlay graphs
 * Multiple vessel support.
-* Clear sensor and resource cache on vessel change. --Move the detector to update in the part module loop.--
+* Clear sensor and resource cache on vessel change. -Move the detector to update in the part module loop.-
 * Manoeuvre node information.
 * Allow the renaming of action group buttons.
 * Integrate video feed.
