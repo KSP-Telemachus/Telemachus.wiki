@@ -1,3 +1,4 @@
+* Export vessel list
 * Integrate CoffeeScript into the build pipeline
 * Modify Alexmun's code to use websockets if available
 * Update Kerbal Maps to use websockets
