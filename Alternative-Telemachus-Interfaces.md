@@ -8,4 +8,6 @@ Telemachus is primarily an API which allows for the retrieval of data from and i
 
 * **Hardware Navigation Ball** ([KSP Forums](http://forum.kerbalspaceprogram.com/entries/936-Hardware-Interface-Project-%28HIP%29))
 
-* **Flight Computer** ([Kotaku](http://www.kotaku.com.au/2014/09/guy-3d-prints-actual-working-flight-computer-for-kerbal-space-program/))
+* **Hardware Flight Computer** ([Kotaku](http://www.kotaku.com.au/2014/09/guy-3d-prints-actual-working-flight-computer-for-kerbal-space-program/))
+
+* **Hardware Instruments** ([rooreynolds](http://rooreynolds.com/2014/08/01/custom-ksp-controller-and-display/))
