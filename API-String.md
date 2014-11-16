@@ -580,6 +580,10 @@ _API strings_ are used to identify values or functions within KSP, such asv.alti
 * Resource Information for Current Stage [string resource type]
 * Not Plotable
 
+### r.resourceCurrentMax
+* Max Resource Information for Current Stage [string resource type]
+* Not Plotable
+
 ### r.resourceMax
 * Max Resource Information [string resource type]
 * Not Plotable
