@@ -25,4 +25,4 @@ The above entry sets whether Telemachus should be part-less or not. Specify a 1 
 <int name="MAXREQUESTLENGTH">20000</int>
 ```
 
-The above entry sets the maximum HTTP request size and if this configuration entry is not present it defaults to 10000 bytes.
+The above entry sets the maximum HTTP request size and if this configuration entry is not present it defaults to 10000 bytes. The minimum allowable value is 8000 bytes.
