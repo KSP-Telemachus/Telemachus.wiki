@@ -1,0 +1,11 @@
+Telemachus is primarily an API which allows for the retrieval of data from and interaction with KSP, and as such it was always hoped that other projects would spawn utilising this API. Projects providing alternative interfaces did spring up, both those providing alternative software interfaces, and those using Telemachus to display KSP data on hardware. Some of these projects are listed below.
+
+* Kerminal ([GitHub](https://github.com/SavinaRoja/Kerminal), [KSP Forums](http://forum.kerbalspaceprogram.com/threads/93469-WIP-Kerminal-Terminal-Interface-to-KSP-via-Telemachus)) - Terminal user interface written in python.
+
+* Primary Flight Display ([KSP Forums](http://forum.kerbalspaceprogram.com/threads/94850-Multiplattform-Primary-Flight-Display-an-alternative-Interface-for-Telemachus)) - Web based interface, including 2D navigation ball.
+
+* mkon ([GitHub](https://github.com/chrisnic/mkon)) - Modular control panel UI for Telemachus.
+
+* Hardware Navigation Ball ((KSP Forums)[http://forum.kerbalspaceprogram.com/entries/936-Hardware-Interface-Project-%28HIP%29])
+
+* Flight Computer ((Kotaku)[http://www.kotaku.com.au/2014/09/guy-3d-prints-actual-working-flight-computer-for-kerbal-space-program/])
