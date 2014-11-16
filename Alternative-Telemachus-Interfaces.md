@@ -11,3 +11,5 @@ Telemachus is primarily an API which allows for the retrieval of data from and i
 * **Hardware Flight Computer** ([Kotaku](http://www.kotaku.com.au/2014/09/guy-3d-prints-actual-working-flight-computer-for-kerbal-space-program/))
 
 * **Hardware Instruments** ([rooreynolds](http://rooreynolds.com/2014/08/01/custom-ksp-controller-and-display/))
+
+Please let me know if you want me to add a link to any other project here.
