@@ -12,4 +12,6 @@ Telemachus is primarily an API which allows for the retrieval of data from and i
 
 * **Hardware Instruments** ([rooreynolds](http://rooreynolds.com/2014/08/01/custom-ksp-controller-and-display/))
 
+* **basaGC** ([GitHub](https://github.com/cashelcomputers/basaGC), [KSP Forums](http://forum.kerbalspaceprogram.com/threads/71470-PYTHON-ALL-OS-basaGC-Apollo-Guidance-Computer-for-KSP)) - Apollo Guidance Computer for KSP written in python.
+
 Please let me know if you want me to add a link to any other project here.
