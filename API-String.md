@@ -497,7 +497,7 @@ _API strings_ are used to identify values or functions within KSP, such asv.alti
 * Plotable
 
 ### b.number
-* Number of Bodies [body id]
+* Number of Bodies
 * Plotable
 
 ### b.o.gravParameter
