@@ -1,3 +1,4 @@
+* Correct the b.number information string - the call does not take an argument.
 * Export vessel list
 * Integrate CoffeeScript into the build pipeline
 * Modify Alexmun's code to use websockets if available
