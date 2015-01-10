@@ -10,6 +10,8 @@ Telemachus is primarily an API which allows for the retrieval of data from and i
 
 * **Hardware Flight Computer** ([Kotaku](http://www.kotaku.com.au/2014/09/guy-3d-prints-actual-working-flight-computer-for-kerbal-space-program/))
 
+* **Nausicaa ([GitHub](https://github.com/fixermark/Nausicaa)) - Google Glass client for the Telemachus plugin to Kerbal Space Program**
+
 * **Hardware Instruments** ([rooreynolds](http://rooreynolds.com/2014/08/01/custom-ksp-controller-and-display/))
 
 * **basaGC** ([GitHub](https://github.com/cashelcomputers/basaGC), [KSP Forums](http://forum.kerbalspaceprogram.com/threads/71470-PYTHON-ALL-OS-basaGC-Apollo-Guidance-Computer-for-KSP)) - Apollo Guidance Computer for KSP written in python.
