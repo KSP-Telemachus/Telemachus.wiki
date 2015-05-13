@@ -17,11 +17,19 @@ _API strings_ are used to identify values or functions within KSP, such asv.alti
 * Not Plotable
 
 ### v.setFbW
-* Set Fly by Wire On or Off [bool state]
+* Set Fly by Wire On or Off [int state]
 * Not Plotable
 
 ### v.setPitchYawRollXYZ
 * Set pitch, yaw, roll, X, Y and Z [float pitch, yaw, roll, x, y, z]
+* Not Plotable
+
+### v.setAttitude
+* Set pitch, yaw, roll [float pitch, yaw, roll]
+* Not Plotable
+
+### v.setTranslation
+* Set X, Y and Z [float x, y, z]
 * Not Plotable
 
 ### f.stage
@@ -473,7 +481,7 @@ _API strings_ are used to identify values or functions within KSP, such asv.alti
 * Plotable
 
 ### b.maxAtmosphere
-* Body Max Atmosphere [body id]
+* Body Atmosphere Depth [body id]
 * Plotable
 
 ### b.radius
@@ -497,7 +505,7 @@ _API strings_ are used to identify values or functions within KSP, such asv.alti
 * Plotable
 
 ### b.number
-* Number of Bodies [body id]
+* Number of Bodies
 * Plotable
 
 ### b.o.gravParameter
