@@ -612,28 +612,52 @@ _API strings_ are used to identify values or functions within KSP, such asv.alti
 * Telemachus Version
 * Plotable
 
-### n.heading
+### n.heading2
 * Heading
 * Plotable
 
-### n.pitch
+### n.pitch2
 * Pitch
 * Plotable
 
-### n.roll
+### n.roll2
 * Roll
 * Plotable
 
-### n.rawheading
+### n.rawheading2
 * Raw Heading
 * Plotable
 
-### n.rawpitch
+### n.rawpitch2
 * Raw Pitch
 * Plotable
 
-### n.rawroll
+### n.rawroll2
 * Raw Roll
+* Plotable
+
+### n.heading
+* Heading calculated using the position of the vessels root part
+* Plotable
+
+### n.pitch
+* Pitch calculated using the position of the vessels root part
+* Plotable
+
+### n.roll
+* Roll calculated using the position of the vessels root part
+* Plotable
+
+### n.rawheading
+* Raw Heading calculated using the position of the vessels root part
+* Plotable
+
+### n.rawpitch
+* Raw Pitch calculated using the position of the vessels root part
+* Plotable
+
+### n.rawroll
+* Raw Roll calculated using the position of the vessels root part
 * Plotable
 
 ### m.toggleMapView
