@@ -18,4 +18,6 @@ Telemachus is primarily an API which allows for the retrieval of data from and i
 
 * **PYKSP** ([GitHub](https://github.com/602p/pyksp),[KSP Forums](http://forum.kerbalspaceprogram.com/threads/96137)) - Python wrapper for Telemachus.
 
+* **KeRD** ([GitHub](https://github.com/Lokaltog/KeRD), [KSP Forums](http://forum.kerbalspaceprogram.com/threads/127667)) - OpenGL Kerbal Remote Display that runs in the browser
+
 Please let me know if you want me to add a link to any other project here.
