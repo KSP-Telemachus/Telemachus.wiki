@@ -1,4 +1,4 @@
-_API strings_ are used to identify values or functions within KSP, such asv.altitude which is mapped to the altitude of the vessel you are currently flying.The API strings which are currently supported are listed below.
+_API strings_ are used to identify values or functions within KSP, such as `v.altitude` which is mapped to the altitude of the vessel you are currently flying. The API strings which are currently supported are listed below.
 
 ### p.paused
 * Returns an integer indicating the state of antenna. 0 - Flight scene; 1 - Paused; 2 - No power; 3 - Off; 4 - Not found.
