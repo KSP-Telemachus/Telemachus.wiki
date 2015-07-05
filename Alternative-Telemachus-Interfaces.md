@@ -4,6 +4,8 @@ Telemachus is primarily an API which allows for the retrieval of data from and i
 
 * **Primary Flight Display** ([KSP Forums](http://forum.kerbalspaceprogram.com/threads/94850-Multiplattform-Primary-Flight-Display-an-alternative-Interface-for-Telemachus)) - Web based interface, including 2D navigation ball.
 
+* **KeRD** ([GitHub](https://github.com/Lokaltog/KeRD), [KSP Forums](http://forum.kerbalspaceprogram.com/threads/127667)) - OpenGL Kerbal Remote Display that runs in the browser
+
 * **mkon** ([GitHub](https://github.com/chrisnic/mkon)) - Modular control panel UI for Telemachus.
 
 * **Hardware Navigation Ball** ([KSP Forums](http://forum.kerbalspaceprogram.com/entries/936-Hardware-Interface-Project-%28HIP%29))
@@ -17,7 +19,5 @@ Telemachus is primarily an API which allows for the retrieval of data from and i
 * **basaGC** ([GitHub](https://github.com/cashelcomputers/basaGC), [KSP Forums](http://forum.kerbalspaceprogram.com/threads/71470-PYTHON-ALL-OS-basaGC-Apollo-Guidance-Computer-for-KSP)) - Apollo Guidance Computer for KSP written in python.
 
 * **PYKSP** ([GitHub](https://github.com/602p/pyksp), [KSP Forums](http://forum.kerbalspaceprogram.com/threads/96137)) - Python wrapper for Telemachus.
-
-* **KeRD** ([GitHub](https://github.com/Lokaltog/KeRD), [KSP Forums](http://forum.kerbalspaceprogram.com/threads/127667)) - OpenGL Kerbal Remote Display that runs in the browser
 
 Please let me know if you want me to add a link to any other project here.
